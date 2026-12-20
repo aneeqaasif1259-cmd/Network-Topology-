@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Study of Network Topologies</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a href="#home" class="brand">🌐 NetTopology</a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#explorer">Topologies</a>
+      <a href="#compare">Compare</a>
+      <a href="#quiz">Quiz</a>
+    </nav>
+  </div>
+</header>
+
+<section id="home" class="hero">
+  <div class="wrap">
+    <p class="tag">Computer Networks</p>
+    <h1>Study of Network Topologies</h1>
+    <p class="lead">Learn how computers are connected in a network. See Bus, Star, Ring, Mesh, Tree and Hybrid topologies with live diagrams, advantages, disadvantages and a quiz.</p>
+    <div class="hero-btns">
+      <a class="btn" href="#explorer">Explore Topologies</a>
+      <a class="btn ghost" href="#quiz">Take the Quiz</a>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="wrap section">
+  <h2>What is a Network Topology?</h2>
+  <p class="intro">A <b>network topology</b> is the way devices (nodes) and cables (links) are arranged in a network. It decides how data travels from one computer to another.</p>
+  <div class="cards">
+    <div class="card"><h3>Physical Topology</h3><p>The real layout of cables and devices, how they are actually placed and wired.</p></div>
+    <div class="card"><h3>Logical Topology</h3><p>The path data follows inside the network, no matter how the cables are placed.</p></div>
+    <div class="card"><h3>Why It Matters</h3><p>Topology affects cost, speed, easy maintenance and what happens when a cable or device fails.</p></div>
+  </div>
+  <div class="terms">
+    <span><b>Node</b> – any device on the network</span>
+    <span><b>Link</b> – cable or wireless connection</span>
+    <span><b>Hub / Switch</b> – central connecting device</span>
+    <span><b>Packet</b> – small piece of data</span>
+  </div>
+</section>
+
+<section id="explorer" class="section alt">
+  <div class="wrap">
+    <h2>Topology Explorer</h2>
+    <p class="intro">Choose a topology. Press <b>Send Data</b> to watch a packet travel from the source (green) to the destination (orange).</p>
+    <div class="tabs" id="tabs"></div>
+    <div class="explorer">
+      <div class="diagram-box">
+        <svg id="diagram" viewBox="0 0 600 360" role="img" aria-label="Topology diagram"></svg>
+        <div class="diagram-bar">
+          <button class="btn small" id="sendBtn">▶ Send Data</button>
+          <span id="status">Press “Send Data” to start.</span>
+        </div>
+      </div>
+      <div class="info" id="info"></div>
+    </div>
+  </div>
+</section>
+
+<section id="compare" class="wrap section">
+  <h2>Comparison of Topologies</h2>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th>Topology</th><th>Cost</th><th>Speed</th><th>Fault Tolerance</th><th>Easy to Expand</th><th>Cable Needed</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Bus</td><td>Low</td><td>Slow when busy</td><td>Poor</td><td>Medium</td><td>Least</td></tr>
+        <tr><td>Star</td><td>Medium</td><td>High</td><td>Good (hub is the weak point)</td><td>Easy</td><td>More</td></tr>
+        <tr><td>Ring</td><td>Medium</td><td>Medium</td><td>Poor (one break affects all)</td><td>Hard</td><td>Medium</td></tr>
+        <tr><td>Mesh</td><td>Very high</td><td>Very high</td><td>Excellent</td><td>Hard</td><td>Most</td></tr>
+        <tr><td>Tree</td><td>Medium</td><td>Good</td><td>Medium</td><td>Easy</td><td>More</td></tr>
+        <tr><td>Hybrid</td><td>High</td><td>High</td><td>Good</td><td>Easy</td><td>More</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="quiz" class="section alt">
+  <div class="wrap narrow">
+    <h2>Quick Quiz</h2>
+    <p class="intro">Test yourself. 5 questions.</p>
+    <div class="quiz" id="quizBox"></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>Study of Network Topologies · Prepared by <b>Aneeqa Asif</b></p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
